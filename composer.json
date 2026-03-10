@@ -1,0 +1,9 @@
+{
+  "name": "collectiveapi/php-sdk",
+  "description": "Collective API PHP SDK",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.1"
+  }
+}
